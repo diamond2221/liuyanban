@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>留言板系统</title>
+    <!-- 外链式CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- 考生个人信息区域 -->
+    <div class="student-info">
+        <h3>考生信息</h3>
+        <p>学号: 20240001</p>
+        <p>姓名: 张同学</p>
+    </div>
+
+    <div class="container">
+        <h1>留言本</h1>
+        <p class="subtitle">谢谢你的留言</p>
+
+        <!-- 发表留言按钮 -->
+        <button id="showFormBtn" class="btn-primary">发表留言</button>
+
+        <!-- 留言表单 -->
+        <div id="messageForm" class="form-container" style="display: none;">
+            <h2>留言 发表评论</h2>
+
+            <form id="submitForm">
+                <div class="form-group">
+                    <label for="name">你的大名</label>
+                    <input type="text" id="name" name="name" placeholder="请输入你的姓名" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="content">留言内容</label>
+                    <textarea id="content" name="content" rows="5" placeholder="请输入你的留言内容" required></textarea>
+                </div>
+
+                <button type="submit" class="btn-submit">提交留言</button>
+            </form>
+        </div>
+
+        <!-- 留言列表 -->
+        <div class="messages-section">
+            <h2>所有留言</h2>
+            <div id="messagesList">
+                <!-- 留言列表将通过JavaScript加载 -->
+                <div class="loading">正在加载留言...</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 外链式JavaScript -->
+    <script src="js/main.js"></script>
+</body>
+</html>
